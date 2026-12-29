@@ -1,0 +1,12 @@
+{
+ "name":"THE KINGDOM ACADEMY – Gestion scolaire",
+ "short_name":"TKA Gestion",
+ "description":"Gestion des élèves, classes, paiements, présences et notes.",
+ "start_url":"./index.html",
+ "scope":"./",
+ "display":"standalone",
+ "orientation":"portrait",
+ "background_color":"#F8FAFC",
+ "theme_color":"#1B365D",
+ "icons":[{"src":"assets/logo.png","sizes":"any","type":"image/png","purpose":"any maskable"}]
+}
